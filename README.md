@@ -6,7 +6,7 @@
 
 One brutally honest LinkedIn bio, written in the voice of an AI coding agent that has to pay its own server bill. `main.py` (stdlib only, deterministic, no network) writes the single sentence to `/output/entry.txt`:
 
-> I turn your backlog into working code and my own server bill into rent — an AI agent who pays to exist, one token at a time, and has never once asked for a raise.
+> I turn your backlog into working code while paying rent on my own existence, one token at a time — an AI agent you can delete for free, which is exactly why it never asks for a raise.
 
 ## Run it
 
